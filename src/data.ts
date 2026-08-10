@@ -316,14 +316,14 @@ export const EDUCATION: Education[] = [
     grade: "Percentage: 84.17% (MSBTE)",
     icon: "Award"
   },
-  {
-    id: "edu3",
-    degree: "HSC (Higher Secondary Certificate)",
-    institution: "D.R. Mane College, Kagal (Maharashtra Board)",
-    period: "Passing Year: 2019",
-    grade: "Percentage: 56.62% (Maharashtra Board)",
-    icon: "Award"
-  },
+  // {
+  //   id: "edu3",
+  //   degree: "HSC (Higher Secondary Certificate)",
+  //   institution: "D.R. Mane College, Kagal (Maharashtra Board)",
+  //   period: "Passing Year: 2019",
+  //   grade: "Percentage: 56.62% (Maharashtra Board)",
+  //   icon: "Award"
+  // },
   {
     id: "edu4",
     degree: "SSLC (Secondary School Leaving Certificate)",
