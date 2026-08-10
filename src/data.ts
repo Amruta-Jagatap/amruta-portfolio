@@ -10,7 +10,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: "Spring Boot", level: 85, icon: "Leaf", color: "from-green-500 to-emerald-500" },
       { name: "Laravel", level: 90, icon: "Cpu", color: "from-red-600 to-pink-600" },
       { name: "REST APIs", level: 95, icon: "Network", color: "from-cyan-500 to-blue-500" },
-      { name: "JSP & Servlets", level: 80, icon: "Database", color: "from-sky-500 to-indigo-500" }
+      { name: "JSP & Servlets", level: 80, icon: "Database", color: "from-sky-500 to-indigo-500" },
+      { name: "Agentic AI", level: 81, icon: "Database", color: "from-sky-500 to-indigo-500" },
     ]
   },
   {
