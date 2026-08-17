@@ -304,7 +304,7 @@ export const EDUCATION: Education[] = [
     id: "edu1",
     degree: "B.Tech in Computer Science & Engg.",
     institution: "D.Y. Patil Technical Campus, Talasande (Shivaji University, Kolhapur)",
-    period: "Passing Year: 2025",
+   // period: "Passing Year: 2025",
     grade: "7.0 CGPA (Shivaji University, Kolhapur)",
     icon: "GraduationCap"
   },
@@ -312,7 +312,7 @@ export const EDUCATION: Education[] = [
     id: "edu2",
     degree: "Diploma in Computer Engineering",
     institution: "Y.D. Mane Institute of Technology, Kagal (MSBTE)",
-    period: "Passing Year: 2021",
+    //period: "Passing Year: 2021",
     grade: "Percentage: 84.17% (MSBTE)",
     icon: "Award"
   },
@@ -328,7 +328,7 @@ export const EDUCATION: Education[] = [
     id: "edu4",
     degree: "SSLC (Secondary School Leaving Certificate)",
     institution: "Kognoli High School, Kognoli (Karnataka Board)",
-    period: "Passing Year: 2017",
+    //period: "Passing Year: 2017",
     grade: "Percentage: 74.08% (Karnataka Board)",
     icon: "BookOpen"
   }
